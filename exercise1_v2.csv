@@ -1,0 +1,15 @@
+Unnamed: 0,d’Ascoli et al. (2025),Wang et al. (2026),Dugré et al. (2025),Guo et al. (2026),Wang et al. (2025)
+Runtime H,24 + 24,15,?,144,312
+Runtime M,0,0,?,0,0
+Type of cores,GPU,Both,CPU,GPU,GPU
+CPU Number of cores,,16,16,,
+CPU Model,,Any (?),Intel Xeon Gold 6130 CPU,,
+GPU Number of GPUs,128 + 1,1,,224,4
+GPU Model,NVIDIA V100,NVIDIA A100,,NVIDIA A100,NVIDIA TRX A6000 (on GA: 'other' + TDP = 300W)
+Memory available (GB),32,64,250,40,48
+Location,World,California,Quebec,Germany,World
+Energy,1.45 MWh (1.44 + 0.01168),10.90 KWh,,12.58 MWh,592.77 kWh
+Carbon footprint,688.67 kg(683.12 + 5.55),2.36 Kg,,4.26 T,281.56 kg
+Tree-months,68.15 (62.1 + 6.05),2.57,,387.4,25.6
+Passenger car km,3931.70 km (3900 + 31.70),13.46,,24400,1610
+Flights,1.2x NYC-San Francisco + 5% Paris-Dublin,2% Paris-Dublin,,1.8x NYC-Melbourne,2.6x Paris-Dublin
